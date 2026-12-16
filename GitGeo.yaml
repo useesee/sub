@@ -133,7 +133,6 @@ proxy-groups:
       - SaasSubSvr
       - GitSubSvr
     filter: ^((?i)(?!解锁|群|免费|网易|试用|过期|Tele).)*$
-    interval: 300
     tolerance: 50
 
   # === ⚡️ 故障切换节点 ===
@@ -150,6 +149,7 @@ proxy-groups:
     use:
       - SaasSubSvr
       - GitSubSvr
+    # filter: (?i)hk|hongkong|港
     tolerance: 50
 
   - name: 🐟 漏网之鱼
