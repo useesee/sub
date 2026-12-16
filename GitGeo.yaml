@@ -128,11 +128,12 @@ proxy-groups:
 
   # === ⏱️ 延时切换所有节点 ===
   - name: 🚁 天机智由
-    type: url-test
+    type: smart
     use:
       - SaasSubSvr
       - GitSubSvr
     filter: ^((?i)(?!解锁|群|免费|网易|试用|过期|Tele).)*$
+    interval: 300
     tolerance: 50
 
   # === ⚡️ 故障切换节点 ===
@@ -149,7 +150,6 @@ proxy-groups:
     use:
       - SaasSubSvr
       - GitSubSvr
-    # filter: (?i)us|sg|hk|united states|america|美
     tolerance: 50
 
   - name: 🐟 漏网之鱼
